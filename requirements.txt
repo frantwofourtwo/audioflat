@@ -1,0 +1,15 @@
+# AudioDesk - dependencias
+# Motor de audio
+numpy>=1.24
+scipy>=1.10
+av>=11.0            # PyAV: enlaza libavformat/libavcodec/libswresample/libavutil de FFmpeg
+
+# Interfaz gráfica
+PySide6>=6.5
+
+# Reproducción de audio (opcional; si no está disponible, la GUI deshabilita
+# los botones de reproducción de forma segura pero el resto sigue funcionando)
+sounddevice>=0.4.6
+
+# Solo para pruebas / generación de audio de prueba
+soundfile>=0.12
